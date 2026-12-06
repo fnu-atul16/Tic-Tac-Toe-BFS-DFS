@@ -36,4 +36,4 @@ The algorithms stop expanding a board when a player has won or when no empty squ
 - `html-visualizer/style.css`: page styling
 - `testingbfsdfs.js`: search tests
 
-Based on the assignment and the supplied GameState starter excerpt. The search implementation was reconstructed from the assignment specification.
+
